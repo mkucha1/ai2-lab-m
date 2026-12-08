@@ -1,13 +1,6 @@
-body {
-  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55727");
-}
-
 * {
   box-sizing: border-box;
 }
 
-body {
-  margin: 0;
-  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: #222;
-}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

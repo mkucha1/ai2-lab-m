@@ -1,6 +1,14 @@
 import {Component, OnInit} from '@angular/core';
+import {DatePipe} from '@angular/common';
 import {forkJoin, Observable} from 'rxjs';
 import {FormsModule} from '@angular/forms';
+import {MatButtonModule} from '@angular/material/button';
+import {MatCheckboxModule} from '@angular/material/checkbox';
+import {MatFormFieldModule} from '@angular/material/form-field';
+import {MatInputModule} from '@angular/material/input';
+import {MatDatepickerModule} from '@angular/material/datepicker';
+import {provideNativeDateAdapter} from '@angular/material/core';
+import {MatCardModule} from '@angular/material/card';
 import {Task} from '../task';
 import {Tasks as TasksService} from '../tasks';
 
@@ -8,6 +16,16 @@ import {Tasks as TasksService} from '../tasks';
   selector: 'app-tasks',
   imports: [
     FormsModule,
+    MatButtonModule,
+    MatCheckboxModule,
+    MatFormFieldModule,
+    MatInputModule,
+    MatDatepickerModule,
+    MatCardModule,
+    DatePipe,
+  ],
+  providers: [
+    provideNativeDateAdapter(),
   ],
   templateUrl: './tasks.html',
   styleUrl: './tasks.css',
@@ -25,6 +43,14 @@ export class Tasks implements OnInit {
     this.tasksService.index().subscribe((tasks) => {
       this.tasks = tasks;
     });
+  }
+
+  canAddTask(): boolean {
+    return (this.newTask.title ?? '').trim().length > 0;
+  }
+
+  canArchiveCompleted(): boolean {
+    return this.tasks.some((task) => task.completed);
   }
 
   addTask(): void {

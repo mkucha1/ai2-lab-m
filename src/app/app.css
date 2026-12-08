@@ -4,29 +4,16 @@
   min-height: 100vh;
 }
 
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 24px;
-  background: #343d85;
-  color: #fff;
+mat-toolbar h1 {
+  margin: 0;
 }
 
-header h1 {
-  margin: 20px 0;
-  font-size: 32px;
-}
-
-nav a {
-  margin-left: 20px;
-  color: #fff;
-  font-size: 18px;
+.mat-mdc-chip-option {
   text-decoration: none;
 }
 
-nav a.active {
-  text-decoration: underline;
+.spacer {
+  flex: 1;
 }
 
 .router-outlet {
@@ -36,7 +23,7 @@ nav a.active {
 
 footer {
   padding: 10px 24px;
-  background: #058048;
-  color: #fff;
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
   font-size: 18px;
 }

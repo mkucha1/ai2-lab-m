@@ -8,32 +8,6 @@ h2 {
   font-size: 28px;
 }
 
-.task {
-  display: flex;
-  align-items: center;
+mat-card {
   margin: 10px 0;
-  padding: 10px 14px;
-  border: 1px solid #333;
-  background: #fff;
-  font-size: 18px;
-}
-
-.title {
-  flex: 1;
-}
-
-.deadline {
-  width: 140px;
-}
-
-.deadline span {
-  padding: 3px 8px;
-  border-radius: 8px;
-  background: orange;
-  font-size: 15px;
-}
-
-.actions button {
-  padding: 3px 10px;
-  font-size: 15px;
 }

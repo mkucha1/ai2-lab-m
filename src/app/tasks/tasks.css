@@ -3,67 +3,34 @@
   margin: 0 auto;
 }
 
-.task {
-  display: flex;
-  align-items: center;
+mat-card {
   margin: 10px 0;
-  padding: 10px 14px;
-  border: 1px solid #333;
-  background: #fff;
-  font-size: 18px;
-}
-
-.title {
-  flex: 1;
-}
-
-.deadline {
-  width: 140px;
-}
-
-.deadline span {
-  padding: 3px 8px;
-  border-radius: 8px;
-  background: orange;
-  font-size: 15px;
 }
 
 .new-task {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: flex-start;
+  gap: 12px;
   margin-bottom: 16px;
-  font-size: 18px;
 }
 
-.new-task input {
-  padding: 4px 6px;
-  font-size: 16px;
-}
-
-.new-task input[type="text"] {
+.new-task mat-form-field {
   flex: 1;
 }
 
 .new-task button {
-  padding: 4px 10px;
-  font-size: 16px;
+  margin-top: 8px;
 }
 
-.task.completed {
-  color: #999;
+mat-card.completed {
+  opacity: 0.6;
+}
+
+mat-card.completed mat-card-title,
+mat-card.completed mat-card-subtitle {
   text-decoration: line-through;
-}
-
-.task.completed .deadline span {
-  opacity: 0.5;
 }
 
 .archive {
   text-align: right;
-}
-
-.archive button {
-  padding: 6px 14px;
-  font-size: 16px;
 }
